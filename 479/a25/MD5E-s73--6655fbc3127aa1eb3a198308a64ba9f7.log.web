@@ -1,0 +1,6 @@
+1775682272s 1 https://dandiarchive.s3.amazonaws.com/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/acquisition/raw_running_wheel_rotation/timestamps/.zattrs?versionId=1qRZrEhwyM7xjRp4kZRZz8a.J50z5htK
+1775682272s 1 https://api.dandiarchive.org/api/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/files?prefix=acquisition%2Fraw_running_wheel_rotation%2Ftimestamps%2F.zattrs&download=true
+1775682276s 1 https://dandiarchive.s3.amazonaws.com/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/processing/running/running_speed/timestamps/.zattrs?versionId=I_A7ceuKlv1zX9oEnq0s707mQegZ_UZS
+1775682276s 1 https://api.dandiarchive.org/api/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/files?prefix=processing%2Frunning%2Frunning_speed%2Ftimestamps%2F.zattrs&download=true
+1775682276s 1 https://dandiarchive.s3.amazonaws.com/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/processing/stimulus/timestamps/timestamps/.zattrs?versionId=dyW_EvjvafkrN6tyAp30jPp3nOLsrosl
+1775682276s 1 https://api.dandiarchive.org/api/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/files?prefix=processing%2Fstimulus%2Ftimestamps%2Ftimestamps%2F.zattrs&download=true

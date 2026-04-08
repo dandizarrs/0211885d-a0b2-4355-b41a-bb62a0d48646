@@ -1,0 +1,6 @@
+1775682272s 1 https://dandiarchive.s3.amazonaws.com/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/acquisition/raw_running_wheel_rotation/timestamps/.zarray?versionId=Oeva6yYsXI8qUhwenrF6lIhD_eDx_s2j
+1775682272s 1 https://api.dandiarchive.org/api/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/files?prefix=acquisition%2Fraw_running_wheel_rotation%2Ftimestamps%2F.zarray&download=true
+1775682272s 1 https://dandiarchive.s3.amazonaws.com/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/acquisition/running_wheel_signal_voltage/data/.zarray?versionId=nuk2V1_1ChRviZmJ1HWtQqHIdOXBvVB7
+1775682272s 1 https://api.dandiarchive.org/api/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/files?prefix=acquisition%2Frunning_wheel_signal_voltage%2Fdata%2F.zarray&download=true
+1775682273s 1 https://dandiarchive.s3.amazonaws.com/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/acquisition/running_wheel_supply_voltage/data/.zarray?versionId=fJK0aRM.m5MBdBmQjAuHo77mBGsQ.bDg
+1775682273s 1 https://api.dandiarchive.org/api/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/files?prefix=acquisition%2Frunning_wheel_supply_voltage%2Fdata%2F.zarray&download=true

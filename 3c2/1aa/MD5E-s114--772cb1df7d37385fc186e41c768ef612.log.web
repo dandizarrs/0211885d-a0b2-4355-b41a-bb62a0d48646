@@ -1,0 +1,4 @@
+1775682273s 1 https://dandiarchive.s3.amazonaws.com/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/acquisition/running_wheel_signal_voltage/data/.zattrs?versionId=dZh66pUkzw.EyAzYf.32net9rbHKReBs
+1775682273s 1 https://api.dandiarchive.org/api/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/files?prefix=acquisition%2Frunning_wheel_signal_voltage%2Fdata%2F.zattrs&download=true
+1775682273s 1 https://dandiarchive.s3.amazonaws.com/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/acquisition/running_wheel_supply_voltage/data/.zattrs?versionId=FywLQraeuxs9f_B089K5Dl3owHR.FMbw
+1775682273s 1 https://api.dandiarchive.org/api/zarr/0211885d-a0b2-4355-b41a-bb62a0d48646/files?prefix=acquisition%2Frunning_wheel_supply_voltage%2Fdata%2F.zattrs&download=true
